@@ -1,4 +1,4 @@
-# ResearchMCP
+# research-mcp
 
 让下一次研究从上次的证据继续，而不是重跑一次。
 
@@ -9,7 +9,7 @@
 
 ## 使用
 
-从仓库根运行以下命令。将 `project` 指向**已有的研究目录**，不必是 ResearchMCP 仓库；请只选本次允许读取的可信目录，避免把整个用户目录作为根。一个服务实例对应一个研究根。
+从 [research-mcp 仓库](https://github.com/mjy194/research-mcp) 根目录运行以下命令。将 `project` 指向**已有的研究目录**，不必是本仓库；请只选本次允许读取的可信目录，避免把整个用户目录作为根。一个服务实例对应一个研究根。
 
 ### 1. 安装 MCP 服务
 
@@ -18,8 +18,10 @@ project="/absolute/path/to/research-project"
 python3 -m venv .venv
 py="$PWD/.venv/bin/python"
 "$py" -m pip install .
-codex mcp add researchmcp -- "$py" -I -m researchmcp --root "$project"
+codex mcp add research-mcp -- "$py" -I -m researchmcp --root "$project"
 ```
+
+Python 模块仍叫 `researchmcp`；安装后也可用 `research-mcp` 命令，旧命令 `researchmcp` 仍可用。已有 MCP 配置无需修改。如果旧版包已装在同一个环境里，建议新建虚拟环境安装。
 
 Windows 下用 `.venv\Scripts\python.exe` 的绝对路径代替 `$py`。其他 MCP 客户端使用同样的命令和参数。开发时也可直接在可信的仓库根运行 `python3 -m researchmcp --root "$project"`，等待客户端发来逐行 JSON-RPC 请求；不启动监听端口。
 

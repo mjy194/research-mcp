@@ -19,7 +19,7 @@ ledger="$project/benchmark/skill-loops/knowledge/attempts.jsonl"
 
 `check` 只读，`--out` 另写新回执；`begin` 加锁重新检查。若输出回执时失败，先按 attempt ID 查询。退出码 0 为查询或登记成功，3 为 skip / reuse / resume，4 为 review，2 为输入或记录异常。非零不是自动重跑信号。
 
-安装同版 ResearchMCP 包后，可给 check、begin **同时**在子命令前加 `--evidence-root "$project"`。历史文件缺失或旧路径在研究根之外时，仅按已登记 SHA-256 复核本地 [证据索引](memory.md) 中的替代副本。不装服务也可用直接路径，但无法验证已迁移副本。原路径仍在而内容变化、索引不可用或验证失败须 review。finish 仍要求本轮冻结文件在原位，不能用替代件通过。
+安装同版 `research-mcp` 包后，可给 check、begin **同时**在子命令前加 `--evidence-root "$project"`。历史文件缺失或旧路径在研究根之外时，仅按已登记 SHA-256 复核本地 [证据索引](memory.md) 中的替代副本。不装服务也可用直接路径，但无法验证已迁移副本。原路径仍在而内容变化、索引不可用或验证失败须 review。finish 仍要求本轮冻结文件在原位，不能用替代件通过。
 
 ### 输入
 
