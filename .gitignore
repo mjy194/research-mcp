@@ -1,0 +1,16 @@
+# Local tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+.env
+.env.*
+# A checkout is not a data store. Never publish local topics, runs or archives.
+/benchmark/skill-loops/
+/mem/
+/published/
+*.zip

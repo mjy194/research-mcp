@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchmcp"
+version = "0.1.0"
+description = "Read-only local research records, evidence and benchmark summaries over MCP"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+researchmcp = "researchmcp.__main__:main"
+
+[tool.setuptools]
+packages = ["researchmcp"]
